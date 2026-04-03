@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tmt-logistics.vercel.app/sitemap.xml

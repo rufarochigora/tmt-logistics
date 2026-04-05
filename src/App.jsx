@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import SharedFooter from './SharedFooter';
-
+import CertificateBanner from './assets/CertificateBanner';
 export default function TMTLogistics() {
   const [formData, setFormData] = useState({
     location: '',
@@ -132,7 +132,7 @@ export default function TMTLogistics() {
              Global Supply Chain: UK, USA, and across Africa From CHINA
           </p>
         </div>
-
+        <CertificateBanner />
         <form onSubmit={handlePlaceOrder} style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
 
           <div>
